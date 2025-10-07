@@ -1,0 +1,781 @@
+{
+    "version": "v0.3",
+    "robotConfiguration": {
+        "mass": 74.08797700309194,
+        "rotationalInertia": 6,
+        "motorMaxTorque": 1.162295081967213,
+        "motorMaxVelocity": 4800,
+        "gearing": 6.75,
+        "wheelbase": 0.5778496879611685,
+        "trackWidth": 0.5778496879611685,
+        "bumperLength": 0.8762995267982555,
+        "bumperWidth": 0.8762995267982555,
+        "wheelRadius": 0.050799972568014815
+    },
+    "paths": {
+        "Training_1_note": {
+            "waypoints": [
+                {
+                    "x": 1.4101017713546753,
+                    "y": 5.567087173461914,
+                    "heading": 0,
+                    "isInitialGuess": false,
+                    "translationConstrained": true,
+                    "headingConstrained": true,
+                    "controlIntervalCount": 8
+                },
+                {
+                    "x": 2.5015885829925537,
+                    "y": 5.547596454620361,
+                    "heading": 0,
+                    "isInitialGuess": false,
+                    "translationConstrained": true,
+                    "headingConstrained": true,
+                    "controlIntervalCount": 40
+                }
+            ],
+            "trajectory": [
+                {
+                    "x": 1.4101017713546753,
+                    "y": 5.567087173461914,
+                    "heading": 1.1257773477560432e-28,
+                    "angularVelocity": 5.676376352291124e-29,
+                    "velocityX": -9.624658983637423e-20,
+                    "velocityY": 1.7180063101440574e-21,
+                    "timestamp": 0
+                },
+                {
+                    "x": 1.478319703561319,
+                    "y": 5.565869003418616,
+                    "heading": 7.394109882587636e-18,
+                    "angularVelocity": 8.174034143179914e-17,
+                    "velocityX": 0.754135017691098,
+                    "velocityY": -0.013466615850657554,
+                    "timestamp": 0.0904585128741317
+                },
+                {
+                    "x": 1.614755564518917,
+                    "y": 5.56343266339372,
+                    "heading": 2.6091979162034793e-18,
+                    "angularVelocity": -5.2896201735585253e-17,
+                    "velocityX": 1.5082699971810944,
+                    "velocityY": -0.026933231019156643,
+                    "timestamp": 0.1809170257482634
+                },
+                {
+                    "x": 1.8194093461652672,
+                    "y": 5.5597781535312345,
+                    "heading": -1.1295498076377051e-17,
+                    "angularVelocity": -1.5371351219724487e-16,
+                    "velocityX": 2.2624048875351885,
+                    "velocityY": -0.04039984459595275,
+                    "timestamp": 0.2713755386223951
+                },
+                {
+                    "x": 2.0922810081824146,
+                    "y": 5.5549054745510364,
+                    "heading": -4.099404030724554e-18,
+                    "angularVelocity": 7.955131795666953e-17,
+                    "velocityX": 3.0165393322100145,
+                    "velocityY": -0.05386645021423829,
+                    "timestamp": 0.3618340514965268
+                },
+                {
+                    "x": 2.296934789827627,
+                    "y": 5.551250964688576,
+                    "heading": -3.791024781423247e-18,
+                    "angularVelocity": 3.4090675445127688e-18,
+                    "velocityX": 2.2624048875351903,
+                    "velocityY": -0.04039984459595276,
+                    "timestamp": 0.4522925643706585
+                },
+                {
+                    "x": 2.4333706507853545,
+                    "y": 5.5488146246636525,
+                    "heading": -1.443063653275756e-18,
+                    "angularVelocity": 2.5956219745984407e-17,
+                    "velocityX": 1.5082699971810958,
+                    "velocityY": -0.026933231019156643,
+                    "timestamp": 0.5427510772447902
+                },
+                {
+                    "x": 2.5015885829925537,
+                    "y": 5.547596454620361,
+                    "heading": -2.2738310560992345e-28,
+                    "angularVelocity": 1.595276724139446e-17,
+                    "velocityX": 0.7541350176910999,
+                    "velocityY": -0.013466615850657553,
+                    "timestamp": 0.6332095901189219
+                },
+                {
+                    "x": 2.5015885829925537,
+                    "y": 5.547596454620361,
+                    "heading": -1.1257394897326463e-28,
+                    "angularVelocity": 2.4709754046117378e-29,
+                    "velocityX": -2.105308657189928e-19,
+                    "velocityY": 3.7595611105926646e-21,
+                    "timestamp": 0.7236681029930536
+                }
+            ],
+            "trajectoryWaypoints": [
+                {
+                    "timestamp": 0,
+                    "isStopPoint": true,
+                    "x": 1.4101017713546753,
+                    "y": 5.567087173461914,
+                    "heading": 0,
+                    "isInitialGuess": false,
+                    "translationConstrained": true,
+                    "headingConstrained": true,
+                    "controlIntervalCount": 8
+                },
+                {
+                    "timestamp": 0.7236681029930536,
+                    "isStopPoint": true,
+                    "x": 2.5015885829925537,
+                    "y": 5.547596454620361,
+                    "heading": 0,
+                    "isInitialGuess": false,
+                    "translationConstrained": true,
+                    "headingConstrained": true,
+                    "controlIntervalCount": 40
+                }
+            ],
+            "constraints": [
+                {
+                    "scope": [
+                        "first"
+                    ],
+                    "type": "StopPoint"
+                },
+                {
+                    "scope": [
+                        "last"
+                    ],
+                    "type": "StopPoint"
+                }
+            ],
+            "usesControlIntervalGuessing": true,
+            "defaultControlIntervalCount": 40,
+            "usesDefaultFieldObstacles": true,
+            "circleObstacles": [],
+            "eventMarkers": [],
+            "isTrajectoryStale": false
+        },
+        "Training_2_note": {
+            "waypoints": [
+                {
+                    "x": 2.482097625732422,
+                    "y": 5.567087173461914,
+                    "heading": 0,
+                    "isInitialGuess": false,
+                    "translationConstrained": true,
+                    "headingConstrained": true,
+                    "controlIntervalCount": 8
+                },
+                {
+                    "x": 1.4101017713546753,
+                    "y": 5.586577892303467,
+                    "heading": 0,
+                    "isInitialGuess": false,
+                    "translationConstrained": true,
+                    "headingConstrained": true,
+                    "controlIntervalCount": 40
+                }
+            ],
+            "trajectory": [
+                {
+                    "x": 2.482097625732422,
+                    "y": 5.567087173461914,
+                    "heading": -8.821628177588644e-29,
+                    "angularVelocity": -2.0140545572877013e-29,
+                    "velocityX": 1.0543551466128483e-19,
+                    "velocityY": -1.91807582238322e-21,
+                    "timestamp": 0
+                },
+                {
+                    "x": 2.415097878412667,
+                    "y": 5.568305343506259,
+                    "heading": -3.0457282010349063e-18,
+                    "angularVelocity": -3.397450271279225e-17,
+                    "velocityX": -0.7473691103857426,
+                    "velocityY": 0.013588449192133478,
+                    "timestamp": 0.0896474665445756
+                },
+                {
+                    "x": 2.2810983871963453,
+                    "y": 5.570741683532676,
+                    "heading": -7.36687736993057e-18,
+                    "angularVelocity": -4.8201575664669645e-17,
+                    "velocityX": -1.4947381825706052,
+                    "velocityY": 0.027176897689709656,
+                    "timestamp": 0.1792949330891512
+                },
+                {
+                    "x": 2.080099160079939,
+                    "y": 5.574396193395893,
+                    "heading": -1.2438671805967574e-17,
+                    "angularVelocity": -5.657487667528449e-17,
+                    "velocityX": -2.2421071656200877,
+                    "velocityY": 0.04076534456665211,
+                    "timestamp": 0.2689423996337268
+                },
+                {
+                    "x": 1.812100237008872,
+                    "y": 5.579268872369488,
+                    "heading": -1.4443518284681627e-17,
+                    "angularVelocity": -2.2363671582192504e-17,
+                    "velocityX": -2.989475702992919,
+                    "velocityY": 0.05435378334043049,
+                    "timestamp": 0.3585898661783024
+                },
+                {
+                    "x": 1.6111010098890495,
+                    "y": 5.582923382232703,
+                    "heading": -7.490795601840382e-18,
+                    "angularVelocity": 7.755626426618754e-17,
+                    "velocityX": -2.242107165620088,
+                    "velocityY": 0.04076534456665216,
+                    "timestamp": 0.448237332722878
+                },
+                {
+                    "x": 1.4771015186752092,
+                    "y": 5.585359722259114,
+                    "heading": 3.879397320498573e-18,
+                    "angularVelocity": 1.2683228106706105e-16,
+                    "velocityX": -1.4947381825706059,
+                    "velocityY": 0.02717689768970971,
+                    "timestamp": 0.5378847992674536
+                },
+                {
+                    "x": 1.4101017713546753,
+                    "y": 5.586577892303467,
+                    "heading": 1.8029408956750853e-28,
+                    "angularVelocity": -4.327391868842627e-17,
+                    "velocityX": -0.7473691103857433,
+                    "velocityY": 0.013588449192133546,
+                    "timestamp": 0.6275322658120291
+                },
+                {
+                    "x": 1.4101017713546753,
+                    "y": 5.586577892303467,
+                    "heading": 8.82143735757611e-29,
+                    "angularVelocity": -4.31171390081139e-29,
+                    "velocityX": 2.190192574089527e-19,
+                    "velocityY": -3.981677894885587e-21,
+                    "timestamp": 0.7171797323566047
+                }
+            ],
+            "trajectoryWaypoints": [
+                {
+                    "timestamp": 0,
+                    "isStopPoint": true,
+                    "x": 2.482097625732422,
+                    "y": 5.567087173461914,
+                    "heading": 0,
+                    "isInitialGuess": false,
+                    "translationConstrained": true,
+                    "headingConstrained": true,
+                    "controlIntervalCount": 8
+                },
+                {
+                    "timestamp": 0.7171797323566047,
+                    "isStopPoint": true,
+                    "x": 1.4101017713546753,
+                    "y": 5.586577892303467,
+                    "heading": 0,
+                    "isInitialGuess": false,
+                    "translationConstrained": true,
+                    "headingConstrained": true,
+                    "controlIntervalCount": 40
+                }
+            ],
+            "constraints": [
+                {
+                    "scope": [
+                        "first"
+                    ],
+                    "type": "StopPoint"
+                },
+                {
+                    "scope": [
+                        "last"
+                    ],
+                    "type": "StopPoint"
+                }
+            ],
+            "usesControlIntervalGuessing": true,
+            "defaultControlIntervalCount": 40,
+            "usesDefaultFieldObstacles": true,
+            "circleObstacles": [],
+            "eventMarkers": [],
+            "isTrajectoryStale": false
+        },
+        "Training_3_note": {
+            "waypoints": [
+                {
+                    "x": 1.4295929670333862,
+                    "y": 5.586578369140625,
+                    "heading": 0,
+                    "isInitialGuess": false,
+                    "translationConstrained": true,
+                    "headingConstrained": true,
+                    "controlIntervalCount": 8
+                },
+                {
+                    "x": 1.6050103902816772,
+                    "y": 6.717046737670898,
+                    "heading": 0,
+                    "isInitialGuess": false,
+                    "translationConstrained": true,
+                    "headingConstrained": false,
+                    "controlIntervalCount": 7
+                },
+                {
+                    "x": 2.482097864151001,
+                    "y": 7.028900146484375,
+                    "heading": 0,
+                    "isInitialGuess": false,
+                    "translationConstrained": true,
+                    "headingConstrained": true,
+                    "controlIntervalCount": 40
+                }
+            ],
+            "trajectory": [
+                {
+                    "x": 1.4295929670333862,
+                    "y": 5.586578369140625,
+                    "heading": 6.511574678318694e-29,
+                    "angularVelocity": 2.7155648510050917e-29,
+                    "velocityX": -8.628935541188852e-20,
+                    "velocityY": -1.6004073653140226e-19,
+                    "timestamp": 0
+                },
+                {
+                    "x": 1.419830814800272,
+                    "y": 5.62541791217002,
+                    "heading": 1.4862786120090122e-18,
+                    "angularVelocity": 2.144600739622612e-17,
+                    "velocityX": -0.1408613367078113,
+                    "velocityY": 0.560428665482502,
+                    "timestamp": 0.06930327697630558
+                },
+                {
+                    "x": 1.402641201781099,
+                    "y": 5.703610249430276,
+                    "heading": 5.950190025851203e-18,
+                    "angularVelocity": 6.441125913852775e-17,
+                    "velocityX": -0.24803463514575722,
+                    "velocityY": 1.1282632030089386,
+                    "timestamp": 0.13860655395261115
+                },
+                {
+                    "x": 1.3819553467274721,
+                    "y": 5.82169726887065,
+                    "heading": 8.022814790314714e-18,
+                    "angularVelocity": 2.990659158861273e-17,
+                    "velocityX": -0.2984830726059065,
+                    "velocityY": 1.70391682172175,
+                    "timestamp": 0.20790983092891674
+                },
+                {
+                    "x": 1.36538221891183,
+                    "y": 5.979620132298467,
+                    "heading": 1.1919367744596876e-17,
+                    "angularVelocity": 5.622465680690208e-17,
+                    "velocityX": -0.23913916540044708,
+                    "velocityY": 2.2787214446115365,
+                    "timestamp": 0.2772131079052223
+                },
+                {
+                    "x": 1.369386798811992,
+                    "y": 6.171899454329385,
+                    "heading": 1.8864881745091655e-17,
+                    "angularVelocity": 1.0021912753925367e-16,
+                    "velocityX": 0.057783413350752676,
+                    "velocityY": 2.77446219601748,
+                    "timestamp": 0.34651638488152786
+                },
+                {
+                    "x": 1.412668149041675,
+                    "y": 6.371998198596227,
+                    "heading": 2.118248515427642e-17,
+                    "angularVelocity": 3.344146923772173e-17,
+                    "velocityX": 0.6245209767578009,
+                    "velocityY": 2.8872912363928416,
+                    "timestamp": 0.4158196618578334
+                },
+                {
+                    "x": 1.4928887111772704,
+                    "y": 6.556627508391597,
+                    "heading": 2.189567372126921e-17,
+                    "angularVelocity": 1.0290835447475155e-17,
+                    "velocityX": 1.157529133334266,
+                    "velocityY": 2.664077628803171,
+                    "timestamp": 0.485122938834139
+                },
+                {
+                    "x": 1.6050103902816772,
+                    "y": 6.717046737670898,
+                    "heading": 2.0535961394036073e-17,
+                    "angularVelocity": -1.9619739322593662e-17,
+                    "velocityX": 1.6178409448479936,
+                    "velocityY": 2.3147423365583277,
+                    "timestamp": 0.5544262158104446
+                },
+                {
+                    "x": 1.7723160019844084,
+                    "y": 6.864802291854913,
+                    "heading": 1.7797582610902218e-17,
+                    "angularVelocity": -3.4287297547934915e-17,
+                    "velocityX": 2.0948370082561185,
+                    "velocityY": 1.8500503356107094,
+                    "timestamp": 0.6342919099161595
+                },
+                {
+                    "x": 1.9681801039001727,
+                    "y": 6.967690714435978,
+                    "heading": 1.3836619523694582e-17,
+                    "angularVelocity": -4.95953005077529e-17,
+                    "velocityX": 2.452418452114388,
+                    "velocityY": 1.2882680571812686,
+                    "timestamp": 0.7141576040218743
+                },
+                {
+                    "x": 2.165132623810126,
+                    "y": 7.017405258593806,
+                    "heading": 1.210496432784507e-17,
+                    "angularVelocity": -2.168209084230492e-17,
+                    "velocityX": 2.4660465562253617,
+                    "velocityY": 0.6224768308150135,
+                    "timestamp": 0.7940232981275892
+                },
+                {
+                    "x": 2.322755695250674,
+                    "y": 7.031317001010617,
+                    "heading": 4.372559806518108e-18,
+                    "angularVelocity": -9.681759595659993e-17,
+                    "velocityX": 1.9736017223108233,
+                    "velocityY": 0.17418921318655073,
+                    "timestamp": 0.8738889922333041
+                },
+                {
+                    "x": 2.4289795140914654,
+                    "y": 7.031562588158297,
+                    "heading": -2.6454981895085565e-18,
+                    "angularVelocity": -8.787324796487241e-17,
+                    "velocityX": 1.3300306224118157,
+                    "velocityY": 0.003075001732434652,
+                    "timestamp": 0.9537546863390189
+                },
+                {
+                    "x": 2.482097864151001,
+                    "y": 7.028900146484375,
+                    "heading": -1.338646057008228e-28,
+                    "angularVelocity": 3.3124337220030255e-17,
+                    "velocityX": 0.665095954581074,
+                    "velocityY": -0.033336487008277245,
+                    "timestamp": 1.033620380444734
+                },
+                {
+                    "x": 2.482097864151001,
+                    "y": 7.028900146484375,
+                    "heading": -6.511902517086063e-29,
+                    "angularVelocity": 4.540817403836854e-29,
+                    "velocityX": -2.505210577205373e-19,
+                    "velocityY": -3.4291846004657034e-19,
+                    "timestamp": 1.113486074550449
+                }
+            ],
+            "trajectoryWaypoints": [
+                {
+                    "timestamp": 0,
+                    "isStopPoint": true,
+                    "x": 1.4295929670333862,
+                    "y": 5.586578369140625,
+                    "heading": 0,
+                    "isInitialGuess": false,
+                    "translationConstrained": true,
+                    "headingConstrained": true,
+                    "controlIntervalCount": 8
+                },
+                {
+                    "timestamp": 0.5544262158104446,
+                    "isStopPoint": false,
+                    "x": 1.6050103902816772,
+                    "y": 6.717046737670898,
+                    "heading": 0,
+                    "isInitialGuess": false,
+                    "translationConstrained": true,
+                    "headingConstrained": false,
+                    "controlIntervalCount": 7
+                },
+                {
+                    "timestamp": 1.113486074550449,
+                    "isStopPoint": true,
+                    "x": 2.482097864151001,
+                    "y": 7.028900146484375,
+                    "heading": 0,
+                    "isInitialGuess": false,
+                    "translationConstrained": true,
+                    "headingConstrained": true,
+                    "controlIntervalCount": 40
+                }
+            ],
+            "constraints": [
+                {
+                    "scope": [
+                        "first"
+                    ],
+                    "type": "StopPoint"
+                },
+                {
+                    "scope": [
+                        "last"
+                    ],
+                    "type": "StopPoint"
+                }
+            ],
+            "usesControlIntervalGuessing": true,
+            "defaultControlIntervalCount": 40,
+            "usesDefaultFieldObstacles": true,
+            "circleObstacles": [],
+            "eventMarkers": [],
+            "isTrajectoryStale": false
+        },
+        "Training_3_2_note": {
+            "waypoints": [
+                {
+                    "x": 2.482097864151001,
+                    "y": 7.029,
+                    "heading": 0,
+                    "isInitialGuess": false,
+                    "translationConstrained": true,
+                    "headingConstrained": true,
+                    "controlIntervalCount": 7
+                },
+                {
+                    "x": 1.6050102710723877,
+                    "y": 6.6975555419921875,
+                    "heading": 0,
+                    "isInitialGuess": false,
+                    "translationConstrained": true,
+                    "headingConstrained": false,
+                    "controlIntervalCount": 8
+                },
+                {
+                    "x": 1.449083685874939,
+                    "y": 5.547596454620361,
+                    "heading": 0,
+                    "isInitialGuess": false,
+                    "translationConstrained": true,
+                    "headingConstrained": true,
+                    "controlIntervalCount": 40
+                }
+            ],
+            "trajectory": [
+                {
+                    "x": 2.482097864151001,
+                    "y": 7.029,
+                    "heading": 3.5358272579965383e-29,
+                    "angularVelocity": 2.3563542982905e-29,
+                    "velocityX": 1.0129945054704387e-19,
+                    "velocityY": 1.8523996955103227e-19,
+                    "timestamp": 0
+                },
+                {
+                    "x": 2.4414849193542296,
+                    "y": 7.031328508699088,
+                    "heading": 1.1227551505710438e-18,
+                    "angularVelocity": 1.6074257887542393e-17,
+                    "velocityX": -0.5814473045145423,
+                    "velocityY": 0.03333678740604608,
+                    "timestamp": 0.0698480231681179
+                },
+                {
+                    "x": 2.360213593717444,
+                    "y": 7.032342044797851,
+                    "heading": 4.326954007438766e-18,
+                    "angularVelocity": 4.5873865282755433e-17,
+                    "velocityX": -1.163545107656678,
+                    "velocityY": 0.014510591034738604,
+                    "timestamp": 0.1396960463362358
+                },
+                {
+                    "x": 2.2389901493287843,
+                    "y": 7.025696531363031,
+                    "heading": -1.5127120701217934e-18,
+                    "angularVelocity": -8.360531679608178e-17,
+                    "velocityX": -1.7355314995377342,
+                    "velocityY": -0.09514246980018601,
+                    "timestamp": 0.20954406950435372
+                },
+                {
+                    "x": 2.082176927386808,
+                    "y": 6.999348222858253,
+                    "heading": -9.305224818881604e-18,
+                    "angularVelocity": -1.1156382646584766e-16,
+                    "velocityX": -2.2450631360677087,
+                    "velocityY": -0.377223396020571,
+                    "timestamp": 0.2793920926724716
+                },
+                {
+                    "x": 1.9083849094541143,
+                    "y": 6.9360330040055045,
+                    "heading": -1.1026896743855429e-17,
+                    "angularVelocity": -2.4648828822995203e-17,
+                    "velocityX": -2.4881451192173003,
+                    "velocityY": -0.9064711638329428,
+                    "timestamp": 0.3492401158405895
+                },
+                {
+                    "x": 1.744905585442165,
+                    "y": 6.833367046303488,
+                    "heading": -8.434802238833805e-18,
+                    "angularVelocity": 3.711049132510207e-17,
+                    "velocityX": -2.340500369186702,
+                    "velocityY": -1.4698477214573549,
+                    "timestamp": 0.4190881390087074
+                },
+                {
+                    "x": 1.6050102710723877,
+                    "y": 6.6975555419921875,
+                    "heading": -5.272947262585294e-18,
+                    "angularVelocity": 4.526763728145905e-17,
+                    "velocityX": -2.0028528800743195,
+                    "velocityY": -1.9443857986434865,
+                    "timestamp": 0.4889361621768253
+                },
+                {
+                    "x": 1.4841320930660566,
+                    "y": 6.508071979401316,
+                    "heading": -1.5678214529856432e-18,
+                    "angularVelocity": 4.702117511244877e-17,
+                    "velocityX": -1.5340461290770422,
+                    "velocityY": -2.4047063788579175,
+                    "timestamp": 0.5677331264369272
+                },
+                {
+                    "x": 1.405238277105864,
+                    "y": 6.288297078667612,
+                    "heading": 4.578706483624889e-19,
+                    "angularVelocity": 2.5707743572165615e-17,
+                    "velocityX": -1.0012291298418665,
+                    "velocityY": -2.7891290330451057,
+                    "timestamp": 0.6465300906970292
+                },
+                {
+                    "x": 1.3763323060407184,
+                    "y": 6.0550512375189856,
+                    "heading": 5.71085545402326e-18,
+                    "angularVelocity": 6.666481233160874e-17,
+                    "velocityX": -0.36684117639032604,
+                    "velocityY": -2.9600866396171712,
+                    "timestamp": 0.7253270549571311
+                },
+                {
+                    "x": 1.3896666026032196,
+                    "y": 5.851738819742395,
+                    "heading": 1.0118952443283834e-17,
+                    "angularVelocity": 5.594247076754204e-17,
+                    "velocityX": 0.16922348072432983,
+                    "velocityY": -2.5802062260331993,
+                    "timestamp": 0.8041240192172331
+                },
+                {
+                    "x": 1.4144486829895855,
+                    "y": 5.6989159993748695,
+                    "heading": 7.848214885350808e-18,
+                    "angularVelocity": -2.881757595665224e-17,
+                    "velocityX": 0.31450552212395155,
+                    "velocityY": -1.939450609583912,
+                    "timestamp": 0.882920983477335
+                },
+                {
+                    "x": 1.436385010031644,
+                    "y": 5.59778605733872,
+                    "heading": 4.340751171094663e-18,
+                    "angularVelocity": -4.4512674953982853e-17,
+                    "velocityX": 0.2783905096837713,
+                    "velocityY": -1.2834243423687706,
+                    "timestamp": 0.961717947737437
+                },
+                {
+                    "x": 1.449083685874939,
+                    "y": 5.547596454620361,
+                    "heading": -7.198133047807834e-29,
+                    "angularVelocity": -5.5087796184541636e-17,
+                    "velocityX": 0.1611569171807826,
+                    "velocityY": -0.6369484305593469,
+                    "timestamp": 1.040514911997539
+                },
+                {
+                    "x": 1.449083685874939,
+                    "y": 5.547596454620361,
+                    "heading": -3.535892256663232e-29,
+                    "angularVelocity": 1.603469552255525e-29,
+                    "velocityX": 2.249709448687241e-19,
+                    "velocityY": 2.575975439537193e-19,
+                    "timestamp": 1.1193118762576408
+                }
+            ],
+            "trajectoryWaypoints": [
+                {
+                    "timestamp": 0,
+                    "isStopPoint": true,
+                    "x": 2.482097864151001,
+                    "y": 7.029,
+                    "heading": 0,
+                    "isInitialGuess": false,
+                    "translationConstrained": true,
+                    "headingConstrained": true,
+                    "controlIntervalCount": 7
+                },
+                {
+                    "timestamp": 0.4889361621768253,
+                    "isStopPoint": false,
+                    "x": 1.6050102710723877,
+                    "y": 6.6975555419921875,
+                    "heading": 0,
+                    "isInitialGuess": false,
+                    "translationConstrained": true,
+                    "headingConstrained": false,
+                    "controlIntervalCount": 8
+                },
+                {
+                    "timestamp": 1.1193118762576408,
+                    "isStopPoint": true,
+                    "x": 1.449083685874939,
+                    "y": 5.547596454620361,
+                    "heading": 0,
+                    "isInitialGuess": false,
+                    "translationConstrained": true,
+                    "headingConstrained": true,
+                    "controlIntervalCount": 40
+                }
+            ],
+            "constraints": [
+                {
+                    "scope": [
+                        "first"
+                    ],
+                    "type": "StopPoint"
+                },
+                {
+                    "scope": [
+                        "last"
+                    ],
+                    "type": "StopPoint"
+                }
+            ],
+            "usesControlIntervalGuessing": true,
+            "defaultControlIntervalCount": 40,
+            "usesDefaultFieldObstacles": true,
+            "circleObstacles": [],
+            "eventMarkers": [],
+            "isTrajectoryStale": false
+        }
+    },
+    "splitTrajectoriesAtStopPoints": false,
+    "usesObstacles": false
+}
